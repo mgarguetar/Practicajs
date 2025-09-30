@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricky y Morty</title>
+    <style>
+        * {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: #a0d2eb;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #1a5e63;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .characters {
+            display: flex;
+            margin-top: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .characters-container {
+            border-radius: 12px;
+            padding: 15px;
+            width: 280px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            background-color: #e5eaf5;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .characters-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .characters-container h2 {
+            color: #494d5f;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            min-height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .characters-container img {
+            width: 100%;
+            border-radius: 8px;
+            max-height: 200px;
+            object-fit: cover;
+        }
+        
+        .character-info {
+            margin-top: 15px;
+            text-align: left;
+            color: #494d5f;
+        }
+        
+        .character-info p {
+            margin: 8px 0;
+        }
+        
+        .loading {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #1a5e63;
+            margin: 30px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .characters-container {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Ricky y Morty</h1>
+    
+    <div id="characters" class="characters">
+        <!-- Los personajes se cargarán aquí dinámicamente -->
+    </div>
+    
+    <div id="loading" class="loading">Cargando personajes...</div>
+
+    <script src="practica.js">
+    </script>
+</body>
+</html>
